@@ -1,50 +1,88 @@
-# Welcome to your Expo app 👋
+# Dooit
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+Dooit, günlük görevlerinizi organize etmenize yardımcı olan, modern ve kullanıcı dostu bir Yapılacaklar Listesi (Todo) uygulamasıdır. React Native ve Expo kullanılarak geliştirilmiş olup, arka planda Supabase gücünden faydalanır.
 
-## Get started
+## 🚀 Özellikler
 
-1. Install dependencies
+- **Görev Yönetimi:**
+  - Hızlıca yeni görevler ekleyin.
+  - Görevleri tamamlandı olarak işaretleyin veya silin.
+  - Görevleri düzenleyin ve güncelleyin.
+- **Kategorizasyon:** Görevlerinizi "İş", "Kişisel", "Finans" ve "Diğer" gibi kategorilere ayırın.
+- **Alt Maddeler:** Karmaşık görevleri daha küçük alt maddelere bölün.
+- **Sabitleme:** Önemli görevleri listenin en üstüne sabitleyin.
+- **Kişiselleştirme:** Her görev için farklı arka plan renkleri seçerek görsel ayrım sağlayın.
+- **Güvenli Veritabanı:** Tüm verileriniz Supabase üzerinde güvenli bir şekilde saklanır.
+
+## 🛠 Kullanılan Teknolojiler
+
+Bu proje aşağıdaki teknolojiler kullanılarak geliştirilmiştir:
+
+- **Framework:** [React Native](https://reactnative.dev/) & [Expo](https://expo.dev/)
+- **Dil:** [TypeScript](https://www.typescriptlang.org/)
+- **Veritabanı & Backend:** [Supabase](https://supabase.com/)
+- **Durum Yönetimi (State Management):** [Zustand](https://zustand-demo.pmnd.rs/)
+- **Form Yönetimi:** [React Hook Form](https://react-hook-form.com/) & [Zod](https://zod.dev/)
+- **Yönlendirme (Routing):** [Expo Router](https://docs.expo.dev/router/introduction/)
+- **İkonlar:** [@expo/vector-icons](https://icons.expo.fyi/)
+
+## ⚙️ Kurulum
+
+Projeyi yerel ortamınızda çalıştırmak için aşağıdaki adımları izleyin.
+
+### Gereksinimler
+
+- [Node.js](https://nodejs.org/) (LTS sürümü önerilir)
+- [npm](https://www.npmjs.com/) veya [yarn](https://yarnpkg.com/)
+
+### Adımlar
+
+1. **Repoyu klonlayın:**
+
+   ```bash
+   git clone <repo-url>
+   cd dooit
+   ```
+
+2. **Bağımlılıkları yükleyin:**
 
    ```bash
    npm install
    ```
 
-2. Start the app
+3. **Supabase Kurulumu:**
+   Projenin çalışabilmesi için Supabase bağlantısının yapılması gerekmektedir. Detaylı kurulum adımları için [SUPABASE_SETUP.md](./SUPABASE_SETUP.md) dosyasını inceleyin.
+
+   Kısaca:
+   - Supabase üzerinde yeni bir proje oluşturun.
+   - Veritabanı tablolarını oluşturun (SQL kodları `SUPABASE_SETUP.md` içinde mevcuttur).
+   - `.env` dosyasını oluşturun ve API anahtarlarınızı girin.
+
+4. **Uygulamayı çalıştırın:**
 
    ```bash
-   npx expo start
+   npm start
    ```
 
-In the output, you'll find options to open the app in a
+5. **Cihazda test edin:**
+   - **Android:** `a` tuşuna basın veya `npm run android` komutunu kullanın. (Android Emulator veya fiziksel cihaz gerektirir)
+   - **iOS:** `i` tuşuna basın veya `npm run ios` komutunu kullanın. (macOS ve iOS Simulator gerektirir)
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+## 📂 Proje Yapısı
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+- `app/`: Uygulama sayfaları ve yönlendirme (Expo Router).
+- `components/`: Tekrar kullanılabilir UI bileşenleri.
+- `store/`: Zustand ile yönetilen global durum (store).
+- `hooks/`: Özel React hook'ları.
+- `libs/`: Yardımcı fonksiyonlar ve API istekleri.
+- `styles/`: Global stil dosyaları ve tema ayarları.
 
-## Get a fresh project
+## 🤝 Katkıda Bulunma
 
-When you're ready, run:
+Katkılarınızı bekliyoruz! Bir hata bulursanız veya yeni bir özellik eklemek isterseniz, lütfen bir "issue" açın veya "pull request" gönderin.
 
-```bash
-npm run reset-project
-```
-
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
-
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+1. Bu repoyu "fork"layın.
+2. Yeni bir "branch" oluşturun (`git checkout -b ozellik/yeni-ozellik`).
+3. Değişikliklerinizi yapın ve kaydedin (`git commit -m 'Yeni özellik eklendi'`).
+4. Branch'inizi gönderin (`git push origin ozellik/yeni-ozellik`).
+5. Bir "Pull Request" oluşturun.
